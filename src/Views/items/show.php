@@ -55,17 +55,21 @@ $heroImage = $item['image_url'] ?: 'https://images.unsplash.com/photo-1512436991
             <?php elseif ($item['status'] === Item::STATUS_FINALIZED): ?>
                 <span class="inline-note">Este item ja foi finalizado.</span>
             <?php elseif ($userConversation !== null): ?>
+
                 <a href="<?= e(base_url('/conversations/' . (int) $userConversation['id'])) ?>" class="button-link">
                     <?= $isReservedForViewer ? 'Abrir minha reserva' : 'Abrir minha conversa' ?>
                 </a>
                 <?php if ($approvedReservation !== null && !$isReservedForViewer): ?>
                     <span class="inline-note">O item esta reservado em outra negociacao.</span>
                 <?php endif; ?>
+
             <?php elseif ($approvedReservation !== null && !$isReservedForViewer): ?>
+                
                 <span class="inline-note">O item esta reservado em outra negociacao.</span>
             <?php else: ?>
                 <form action="<?= e(base_url('/items/' . (int) $item['id'] . '/interest')) ?>" method="POST" class="inline-form">
                     <?= csrf_field() ?>
+                     
                     <button type="submit" class="button-link">Tenho interesse</button>
                 </form>
             <?php endif; ?>

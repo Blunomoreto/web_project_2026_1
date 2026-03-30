@@ -14,7 +14,7 @@ declare(strict_types=1);
     <?= csrf_field() ?>
     <?php require __DIR__ . '/form-fields.php'; ?>
 
-    <div class="button-row">
+    <div id="save" class="button-row">
         <button type="submit" class="button-link">Salvar item</button>
         <a href="<?= e(base_url('/dashboard')) ?>" class="ghost-button">Cancelar</a>
     </div>

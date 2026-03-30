@@ -53,6 +53,17 @@ input,
 textarea,
 select {
     font: inherit;
+   
+}
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 16px;
+    border: 1px solid rgba(107, 79, 59, 0.18);
+    background: rgba(107, 79, 59, 0.1);
+    color: var(--text);
 }
 
 .site-shell {
@@ -218,6 +229,7 @@ select {
 .hint-card,
 .list-card,
 .conversation-card {
+    margin-top:10px;
     border: 1px solid var(--line);
     border-radius: var(--radius-md);
     background: rgba(255, 255, 255, 0.55);
@@ -251,6 +263,22 @@ select {
     gap: 8px;
     border: 0;
     cursor: pointer;
+  
+}
+.register-button{
+     display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 0;
+    cursor: pointer;
+}
+
+
+/* sim o margin top 10 não tem 10 pixeis de tamanho e vai ficar assim :D ass: celestino */
+.margintop10{
+ margin-top:12px;
+ margin-bottom:12px;
 }
 
 .button-link {
@@ -258,7 +286,7 @@ select {
     border-radius: 999px;
     background: linear-gradient(135deg, var(--primary), var(--primary-dark));
     color: #fff;
-    box-shadow: 0 14px 30px rgba(46, 125, 91, 0.24);
+   
 }
 
 .button-link:hover {
@@ -288,8 +316,13 @@ select {
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-}
 
+}
+#save{
+margin-left:25px;
+margin-right:25px;
+
+}
 .section-heading {
     margin: 34px 0 18px;
     display: flex;
@@ -311,6 +344,7 @@ select {
 .empty-panel,
 .form-panel {
     padding: 26px;
+    margin-top: 25px;
 }
 
 .filter-form,
@@ -515,6 +549,7 @@ textarea {
 }
 
 .inline-note {
+    margin-top: 15px;
     background: rgba(255, 255, 255, 0.72);
     border: 1px solid var(--line);
 }
@@ -534,6 +569,11 @@ textarea {
 .conversation-layout {
     grid-template-columns: 1fr 1fr;
     align-items: start;
+}
+
+#dash-panel {
+    padding: 26px;
+    padding-bottom: 90px;
 }
 
 .stack-list,
@@ -683,6 +723,76 @@ textarea {
     color: var(--text-soft);
 }
 
+
+
+
+
+
+/*éee.....cadastro*/
+.form-footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+.form-footer .button-link {
+    padding: 13px 48px;
+}
+
+.form-section {
+    display: grid;
+    gap: 16px;
+    margin-bottom: 22220px;
+}
+/* ── Formulário reorganizado ── */
+
+.form-panel {
+    margin-top: 0px;
+
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    
+    border-radius: var(--radius-lg);
+}
+
+.form-section {
+    margin-bottom: 28px;
+    
+}
+
+.form-section:last-of-type {
+    margin-bottom: 0;
+}
+
+.section-label {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text-soft);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--line);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.form-row--image {
+    align-items: start;
+}
+
+.form-col {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* ── Responsivo ── */
+
 @media (max-width: 980px) {
     .hero,
     .item-hero,
@@ -722,6 +832,7 @@ textarea {
     .card-grid,
     .stats-grid,
     .form-grid,
+    .form-row,
     .filter-form,
     .detail-grid {
         grid-template-columns: 1fr;

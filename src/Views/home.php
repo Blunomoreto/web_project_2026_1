@@ -38,7 +38,7 @@ declare(strict_types=1);
     </aside>
 </section>
 
-<section class="filter-panel">
+<section class="filter-panel ">
     <form method="GET" class="filter-form">
         <div class="form-group grow">
             <label for="search">Buscar item</label>

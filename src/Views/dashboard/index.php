@@ -38,16 +38,20 @@ $stats = $dashboard['stats'];
 </section>
 
 <section class="two-column">
-    <div class="panel">
+   <div <?= $dashboard['items'] === [] ? 'id="dash-panel"' : '' ?> class="panel">
         <div class="panel-heading">
             <h2>Meus itens</h2>
             <span class="muted">Cadastros criados por voce</span>
         </div>
-
+        <br>        
+        <br>        
+             
         <?php if ($dashboard['items'] === []): ?>
             <div class="empty-inline">
                 <p>Voce ainda nao publicou nenhum item.</p>
+                
                 <a href="<?= e(base_url('/items/create')) ?>" class="secondary-link">Cadastrar o primeiro item</a>
+                
             </div>
         <?php else: ?>
             <div class="stack-list">
@@ -67,12 +71,12 @@ $stats = $dashboard['stats'];
         <?php endif; ?>
     </div>
 
-    <div class="panel">
+    <div  class="panel">
         <div class="panel-heading">
             <h2>Negociacoes recentes</h2>
             <span class="muted">Ultimas conversas com interessados ou donos</span>
         </div>
-
+        <br>    
         <?php if ($dashboard['recentConversations'] === []): ?>
             <div class="empty-inline">
                 <p>Nenhuma conversa iniciada ainda.</p>
