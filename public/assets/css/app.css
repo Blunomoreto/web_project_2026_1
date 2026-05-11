@@ -6,12 +6,12 @@
     --line: rgba(107, 79, 59, 0.18);
     --text: #2c231d;
     --text-soft: #68564a;
-    --primary: #2e7d5b;
-    --primary-dark: #1f6246;
-    --accent: #e8a35f;
-    --error: #b85c38;
-    --info: #4a7a96;
-    --success: #2e7d5b;
+    --primary: #8c5a35; /* antigo: #a303fd */
+    --primary-dark: #5d3921; /* antigo: #9903be */
+    --accent: #c88a45;
+    --error: #8d4f2f;
+    --info: #7f5f42;
+    --success: #7b5139;
     --shadow: 0 22px 60px rgba(83, 57, 39, 0.14);
     --radius-lg: 28px;
     --radius-md: 18px;
@@ -34,13 +34,14 @@ body {
     font-family: var(--font-body);
     background:
         radial-gradient(circle at top left, rgba(232, 163, 95, 0.18), transparent 32%),
-        radial-gradient(circle at top right, rgba(46, 125, 91, 0.16), transparent 26%),
+        radial-gradient(circle at top right, rgba(139, 93, 59, 0.16), transparent 26%), /* mais marrom sutil */
         linear-gradient(180deg, #fbf6ee 0%, #f4efe7 100%);
 }
 
 a {
     color: inherit;
     text-decoration: none;
+    margin-top: 8px;
 }
 
 img {
@@ -99,11 +100,11 @@ select {
     display: grid;
     place-items: center;
     border-radius: 16px;
-    background: linear-gradient(135deg, var(--primary), #5aa57f);
+    background: linear-gradient(135deg, var(--primary), #b07a4f); /* mais tom madeira */
     color: #fff;
     font-family: var(--font-display);
     font-size: 1.35rem;
-    box-shadow: 0 10px 24px rgba(46, 125, 91, 0.28);
+    box-shadow: 0 10px 24px rgba(107, 79, 59, 0.28);
 }
 
 .brand strong {
@@ -132,7 +133,7 @@ select {
 .topnav a.active,
 .topnav a:hover,
 .ghost-button:hover {
-    background: rgba(46, 125, 91, 0.1);
+    background: rgba(123, 75, 40, 0.1); /* antigo verde */
 }
 
 .page {
@@ -377,6 +378,10 @@ label {
     font-weight: 700;
 }
 
+#mt-8{
+    margin-top: 8px;
+
+}
 input,
 textarea,
 select {
@@ -391,8 +396,8 @@ select {
 input:focus,
 textarea:focus,
 select:focus {
-    outline: 2px solid rgba(46, 125, 91, 0.18);
-    border-color: rgba(46, 125, 91, 0.5);
+    outline: 2px solid rgba(123, 75, 40, 0.18); /* antigo verde */
+    border-color: rgba(123, 75, 40, 0.5);
 }
 
 textarea {
@@ -517,7 +522,7 @@ textarea {
 }
 
 .chip {
-    background: rgba(46, 125, 91, 0.1);
+    background: rgba(123, 75, 40, 0.1); /* antigo verde */
     color: var(--primary-dark);
 }
 
@@ -534,7 +539,7 @@ textarea {
 }
 
 .status-disponivel {
-    background: rgba(46, 125, 91, 0.14);
+    background: rgba(139, 93, 59, 0.14); /* tom marrom */
     color: var(--primary-dark);
 }
 
@@ -643,7 +648,7 @@ textarea {
 
 .message-bubble.mine {
     margin-left: auto;
-    background: rgba(46, 125, 91, 0.12);
+    background: rgba(139, 93, 59, 0.12); /* antigo verde */
     border-radius: 20px 20px 8px 20px;
 }
 
@@ -678,8 +683,8 @@ textarea {
 }
 
 .flash-success {
-    background: rgba(46, 125, 91, 0.14);
-    border-color: rgba(46, 125, 91, 0.2);
+    background: rgba(139, 93, 59, 0.14); /* tom marrom */
+    border-color: rgba(139, 93, 59, 0.2);
 }
 
 .flash-error {
@@ -688,8 +693,8 @@ textarea {
 }
 
 .flash-info {
-    background: rgba(74, 122, 150, 0.14);
-    border-color: rgba(74, 122, 150, 0.2);
+    background: rgba(129, 87, 56, 0.14); /* mais marrom sutil */
+    border-color: rgba(129, 87, 56, 0.2);
 }
 
 .flash-close {

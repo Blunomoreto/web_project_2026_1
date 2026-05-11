@@ -22,6 +22,9 @@ final class ConversationController extends Controller
         ]);
     }
 
+    
+
+
     public function show(array $params): void
     {
         $user = $this->requireAuth();

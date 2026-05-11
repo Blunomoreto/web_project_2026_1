@@ -31,6 +31,8 @@ final class ConversationService
         return $this->conversations->findByItemAndInterestedUser($itemId, $userId);
     }
 
+    
+
     public function requestInterest(int $itemId, int $userId): array
     {
         $item = $this->items->findById($itemId);
