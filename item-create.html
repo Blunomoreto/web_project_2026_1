@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Troca e Doa | Cadastrar item</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header class="topbar"><div class="container topbar-inner"><a class="brand" href="index.html">Troca e Doa</a><nav class="nav"><a href="index.html">Início</a><a href="dashboard.html">Painel</a><a href="conversations.html">Conversas</a><a href="item-create.html">Cadastrar item</a><a href="login.html">Entrar</a><a href="register.html">Registrar</a></nav></div></header>
+    <main class="container">
+        <section class="panel">
+            <span class="eyebrow">Item</span>
+            <h1>Cadastrar item</h1>
+            <div><label>Título</label><input type="text" placeholder="Ex.: Mochila escolar"></div>
+            <div class="grid-2" style="grid-template-columns: 1fr 1fr; margin-top: .75rem;">
+                <div><label>Categoria</label><select><option>Roupas</option><option>Livros</option><option>Eletrônicos</option><option>Acessórios</option></select></div>
+                <div><label>Tipo</label><select><option>Doação</option><option>Troca</option></select></div>
+            </div>
+            <div style="margin-top: .75rem;"><label>URL da imagem</label><input type="url" placeholder="https://..." data-image-input></div>
+            <div class="image-preview" data-image-preview>
+                <div class="image-preview-placeholder">Preview da imagem</div>
+            </div>
+            <div style="margin-top: .75rem;"><label>Descrição</label><textarea placeholder="Descreva estado, condições e observações."></textarea></div>
+            <div class="row" style="margin-top: 1rem;">
+                <a class="btn" href="item-detail.html">Salvar item</a>
+                <a class="btn btn-ghost" href="dashboard.html">Cancelar</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

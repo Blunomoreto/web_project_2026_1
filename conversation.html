@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Troca e Doa | Conversa</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header class="topbar"><div class="container topbar-inner"><a class="brand" href="index.html">Troca e Doa</a><nav class="nav"><a href="index.html">Início</a><a href="dashboard.html">Painel</a><a href="conversations.html">Conversas</a><a href="item-create.html">Cadastrar item</a><a href="login.html">Entrar</a><a href="register.html">Registrar</a></nav></div></header>
+    <main class="container">
+        <section class="panel">
+            <span class="eyebrow">Conversa</span>
+            <h1>Mochila seminova • com João</h1>
+            <div class="messages-list" data-messages-list>
+                <div class="message">Oi! Tenho interesse na mochila. Aceita troca por fone bluetooth?</div>
+                <div class="message me">Aceito sim. Pode mandar foto do fone?</div>
+                <div class="message">Claro! Posso entregar no campus amanhã à tarde.</div>
+            </div>
+
+            <div style="margin-top: 1rem;">
+                <label>Nova mensagem</label>
+                <textarea placeholder="Digite sua mensagem..."></textarea>
+            </div>
+
+            <div class="row" style="margin-top: 1rem;">
+                <a class="btn" href="conversation.html">Enviar</a>
+                <a class="btn btn-secondary" href="conversations.html">Voltar</a>
+                <a class="btn btn-ghost" href="conversation.html" data-confirm="Confirmar aprovação da reserva?">Aprovar reserva</a>
+                <a class="btn btn-ghost" href="conversation.html" data-confirm="Deseja cancelar esta negociação?">Cancelar</a>
+                <a class="btn btn-ghost" href="conversation.html" data-confirm="Marcar negociação como concluída?">Concluir</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
