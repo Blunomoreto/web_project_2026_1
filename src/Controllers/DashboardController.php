@@ -17,7 +17,7 @@ final class DashboardController extends Controller
         $dashboard = $this->container->get(DashboardService::class);
 
         $this->render('dashboard.index', [
-            'pageTitle' => 'Meu painel',
+            'pageTitle' => 'Meu Perfil',
             'dashboard' => $dashboard->build((int) $user['id']),
         ]);
     }

@@ -14,7 +14,7 @@ $heroImage = $item['image_url'] ?: 'https://images.unsplash.com/photo-1512436991
         <img src="<?= e($heroImage) ?>" alt="<?= e($item['title']) ?>">
         <span class="status-badge status-<?= e($item['status']) ?> large"><?= e(Item::statusLabel($item['status'])) ?></span>
     </div>
-
+    
     <div class="item-show-copy">
         <span class="eyebrow"><?= e(Item::categoryLabel($item['category'])) ?></span>
         <h1><?= e($item['title']) ?></h1>

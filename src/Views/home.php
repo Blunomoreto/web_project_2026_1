@@ -25,15 +25,15 @@ declare(strict_types=1);
     <aside class="hero-panel">
         <div class="hero-stat">
             <strong>3 fluxos centrais</strong>
-            <span>Cadastro, negociacao e reserva</span>
+            <span>Cadastro, negociacao e reserva.</span>
         </div>
         <div class="hero-stat">
-            <strong>MVP didatico</strong>
-            <span>Codigo comentado para facilitar estudo do grupo</span>
+            <strong>Menos desperdício </strong>
+            <span>Objetos úteis não precisam virar descarte,ajude a comunidade a crescer. </span>
         </div>
         <div class="hero-stat">
-            <strong>Localhost pronto</strong>
-            <span>Planejado para rodar em `localhost:8000`</span>
+            <strong>Comunidade local</strong>
+            <span>Conectando pessoas interessadas em trocar e doar</span>
         </div>
     </aside>
 </section>

@@ -866,3 +866,8 @@ textarea {
         padding: 22px;
     }
 }
+
+#button-exit-layer:hover{
+    background: rgba(187, 35, 35, 0.2);
+  
+}

@@ -10,7 +10,7 @@ $stats = $dashboard['stats'];
 <section class="section-heading">
     <div>
         <span class="eyebrow">Painel do usuario</span>
-        <h1>Meu painel</h1>
+        <h1>Meu Perfil</h1>
     </div>
     <div class="button-row">
         <a href="<?= e(base_url('/items/create')) ?>" class="button-link">Cadastrar item</a>

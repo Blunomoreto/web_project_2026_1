@@ -13,7 +13,7 @@ declare(strict_types=1);
         <?= csrf_field() ?>
 
         <h2>Entrar</h2>
-
+        <br>
         <?php if (error('credentials') !== null): ?>
             <div class="field-error general-error"><?= e(error('credentials')) ?></div>
         <?php endif; ?>
@@ -23,13 +23,13 @@ declare(strict_types=1);
             <input id="email" name="email" type="email" value="<?= e(old('email')) ?>" placeholder="voce@exemplo.com">
             <?php if (error('email') !== null): ?><small class="field-error"><?= e(error('email')) ?></small><?php endif; ?>
         </div>
-
+        <br>
         <div class="form-group">
             <label for="password">Senha</label>
             <input id="password" name="password" type="password" placeholder="Sua senha">
             <?php if (error('password') !== null): ?><small class="field-error"><?= e(error('password')) ?></small><?php endif; ?>
         </div>
-
+        <br>
         <button type="submit" class="button-link full-width">Entrar</button>
 
         <p class="muted centered-text">

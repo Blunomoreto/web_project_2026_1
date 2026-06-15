@@ -57,7 +57,7 @@ $conversationData = $conversation;
                 </p>
             </div>
         <?php endif; ?>
-
+         <br>               
         <?php if ($isOwner): ?>
             <div class="stack-actions">
                 <?php if ($canApprove): ?>
