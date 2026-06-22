@@ -12,7 +12,8 @@ $pageTitle = $pageTitle ?? $appName;
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= e($pageTitle) ?> | <?= e($appName) ?></title>
+    <link rel="icon" href="<?= e(asset('assets\favicon.png')) ?>" type="image/png">
+    <title><?= e($appName) ?></title>
     <link rel="stylesheet" href="<?= e(asset('assets/css/app.css')) ?>">
 </head>
 <body>
@@ -34,7 +35,7 @@ $pageTitle = $pageTitle ?? $appName;
                 <a href="<?= e(base_url('/conversations')) ?>" class="<?= current_path() === '/conversations' ? 'active' : '' ?>">Negociacoes</a>
                 <form action="<?= e(base_url('/logout')) ?>" method="POST" class="inline-form">
                     <?= csrf_field() ?>
-                    <button type="submit" class="ghost-button">Sair</button>
+                    <button type="submit" id="button-exit-layer"class="ghost-button">Sair</button>
                 </form>
             <?php else: ?>
                 <a href="<?= e(base_url('/login')) ?>" class="<?= current_path() === '/login' ? 'active' : '' ?>">Entrar</a>
@@ -62,9 +63,9 @@ $pageTitle = $pageTitle ?? $appName;
     <footer class="footer">
         <div>
             <strong><?= e($appName) ?></strong>
-            <p>Projeto academico em PHP, JavaScript e SQLite para troca e doacao de itens.</p>
+            <p>Projeto academico em PHP, JavaScript e SQLite para troca e doação de itens.</p>
         </div>
-        <p>Demo local em <?= e(app_config('base_url', 'http://localhost:8000')) ?></p>
+        <p>promovendo a troca e doação entre usuarios da comunidade. </p>
     </footer>
 </div>
 

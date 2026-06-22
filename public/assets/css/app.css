@@ -6,12 +6,12 @@
     --line: rgba(107, 79, 59, 0.18);
     --text: #2c231d;
     --text-soft: #68564a;
-    --primary: #2e7d5b;
-    --primary-dark: #1f6246;
-    --accent: #e8a35f;
-    --error: #b85c38;
-    --info: #4a7a96;
-    --success: #2e7d5b;
+    --primary: #8c5a35; /* antigo: #a303fd */
+    --primary-dark: #5d3921; /* antigo: #9903be */
+    --accent: #c88a45;
+    --error: #8d4f2f;
+    --info: #7f5f42;
+    --success: #7b5139;
     --shadow: 0 22px 60px rgba(83, 57, 39, 0.14);
     --radius-lg: 28px;
     --radius-md: 18px;
@@ -34,13 +34,14 @@ body {
     font-family: var(--font-body);
     background:
         radial-gradient(circle at top left, rgba(232, 163, 95, 0.18), transparent 32%),
-        radial-gradient(circle at top right, rgba(46, 125, 91, 0.16), transparent 26%),
+        radial-gradient(circle at top right, rgba(139, 93, 59, 0.16), transparent 26%), /* mais marrom sutil */
         linear-gradient(180deg, #fbf6ee 0%, #f4efe7 100%);
 }
 
 a {
     color: inherit;
     text-decoration: none;
+    margin-top: 8px;
 }
 
 img {
@@ -53,6 +54,17 @@ input,
 textarea,
 select {
     font: inherit;
+   
+}
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 16px;
+    border: 1px solid rgba(107, 79, 59, 0.18);
+    background: rgba(107, 79, 59, 0.1);
+    color: var(--text);
 }
 
 .site-shell {
@@ -88,11 +100,11 @@ select {
     display: grid;
     place-items: center;
     border-radius: 16px;
-    background: linear-gradient(135deg, var(--primary), #5aa57f);
+    background: linear-gradient(135deg, var(--primary), #b07a4f); /* mais tom madeira */
     color: #fff;
     font-family: var(--font-display);
     font-size: 1.35rem;
-    box-shadow: 0 10px 24px rgba(46, 125, 91, 0.28);
+    box-shadow: 0 10px 24px rgba(107, 79, 59, 0.28);
 }
 
 .brand strong {
@@ -121,7 +133,7 @@ select {
 .topnav a.active,
 .topnav a:hover,
 .ghost-button:hover {
-    background: rgba(46, 125, 91, 0.1);
+    background: rgba(123, 75, 40, 0.1); /* antigo verde */
 }
 
 .page {
@@ -218,6 +230,7 @@ select {
 .hint-card,
 .list-card,
 .conversation-card {
+    margin-top:10px;
     border: 1px solid var(--line);
     border-radius: var(--radius-md);
     background: rgba(255, 255, 255, 0.55);
@@ -251,6 +264,22 @@ select {
     gap: 8px;
     border: 0;
     cursor: pointer;
+  
+}
+.register-button{
+     display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 0;
+    cursor: pointer;
+}
+
+
+/* sim o margin top 10 não tem 10 pixeis de tamanho e vai ficar assim :D ass: celestino */
+.margintop10{
+ margin-top:12px;
+ margin-bottom:12px;
 }
 
 .button-link {
@@ -258,7 +287,7 @@ select {
     border-radius: 999px;
     background: linear-gradient(135deg, var(--primary), var(--primary-dark));
     color: #fff;
-    box-shadow: 0 14px 30px rgba(46, 125, 91, 0.24);
+   
 }
 
 .button-link:hover {
@@ -288,8 +317,13 @@ select {
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-}
 
+}
+#save{
+margin-left:25px;
+margin-right:25px;
+
+}
 .section-heading {
     margin: 34px 0 18px;
     display: flex;
@@ -311,6 +345,7 @@ select {
 .empty-panel,
 .form-panel {
     padding: 26px;
+    margin-top: 25px;
 }
 
 .filter-form,
@@ -343,6 +378,10 @@ label {
     font-weight: 700;
 }
 
+#mt-8{
+    margin-top: 8px;
+
+}
 input,
 textarea,
 select {
@@ -357,8 +396,8 @@ select {
 input:focus,
 textarea:focus,
 select:focus {
-    outline: 2px solid rgba(46, 125, 91, 0.18);
-    border-color: rgba(46, 125, 91, 0.5);
+    outline: 2px solid rgba(123, 75, 40, 0.18); /* antigo verde */
+    border-color: rgba(123, 75, 40, 0.5);
 }
 
 textarea {
@@ -483,7 +522,7 @@ textarea {
 }
 
 .chip {
-    background: rgba(46, 125, 91, 0.1);
+    background: rgba(123, 75, 40, 0.1); /* antigo verde */
     color: var(--primary-dark);
 }
 
@@ -500,7 +539,7 @@ textarea {
 }
 
 .status-disponivel {
-    background: rgba(46, 125, 91, 0.14);
+    background: rgba(139, 93, 59, 0.14); /* tom marrom */
     color: var(--primary-dark);
 }
 
@@ -515,6 +554,7 @@ textarea {
 }
 
 .inline-note {
+    margin-top: 15px;
     background: rgba(255, 255, 255, 0.72);
     border: 1px solid var(--line);
 }
@@ -534,6 +574,11 @@ textarea {
 .conversation-layout {
     grid-template-columns: 1fr 1fr;
     align-items: start;
+}
+
+#dash-panel {
+    padding: 26px;
+    padding-bottom: 90px;
 }
 
 .stack-list,
@@ -603,7 +648,7 @@ textarea {
 
 .message-bubble.mine {
     margin-left: auto;
-    background: rgba(46, 125, 91, 0.12);
+    background: rgba(139, 93, 59, 0.12); /* antigo verde */
     border-radius: 20px 20px 8px 20px;
 }
 
@@ -638,8 +683,8 @@ textarea {
 }
 
 .flash-success {
-    background: rgba(46, 125, 91, 0.14);
-    border-color: rgba(46, 125, 91, 0.2);
+    background: rgba(139, 93, 59, 0.14); /* tom marrom */
+    border-color: rgba(139, 93, 59, 0.2);
 }
 
 .flash-error {
@@ -648,8 +693,8 @@ textarea {
 }
 
 .flash-info {
-    background: rgba(74, 122, 150, 0.14);
-    border-color: rgba(74, 122, 150, 0.2);
+    background: rgba(129, 87, 56, 0.14); /* mais marrom sutil */
+    border-color: rgba(129, 87, 56, 0.2);
 }
 
 .flash-close {
@@ -682,6 +727,76 @@ textarea {
     place-items: center;
     color: var(--text-soft);
 }
+
+
+
+
+
+
+/*éee.....cadastro*/
+.form-footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+.form-footer .button-link {
+    padding: 13px 48px;
+}
+
+.form-section {
+    display: grid;
+    gap: 16px;
+    margin-bottom: 22220px;
+}
+/* ── Formulário reorganizado ── */
+
+.form-panel {
+    margin-top: 0px;
+
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    
+    border-radius: var(--radius-lg);
+}
+
+.form-section {
+    margin-bottom: 28px;
+    
+}
+
+.form-section:last-of-type {
+    margin-bottom: 0;
+}
+
+.section-label {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text-soft);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--line);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.form-row--image {
+    align-items: start;
+}
+
+.form-col {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* ── Responsivo ── */
 
 @media (max-width: 980px) {
     .hero,
@@ -722,6 +837,7 @@ textarea {
     .card-grid,
     .stats-grid,
     .form-grid,
+    .form-row,
     .filter-form,
     .detail-grid {
         grid-template-columns: 1fr;
@@ -749,4 +865,9 @@ textarea {
     .filter-panel {
         padding: 22px;
     }
+}
+
+#button-exit-layer:hover{
+    background: rgba(187, 35, 35, 0.2);
+  
 }

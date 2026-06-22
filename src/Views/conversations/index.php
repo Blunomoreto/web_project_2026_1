@@ -32,13 +32,18 @@ $viewer = current_user();
                             <p>Conversa com <?= e($otherPerson) ?></p>
                         </div>
                         <div class="list-actions">
-                            <span class="status-badge status-<?= e($conversation['item_status']) ?>"><?= e(Item::statusLabel($conversation['item_status'])) ?></span>
+                            <span
+                                class="status-badge status-<?= e($conversation['item_status']) ?>"><?= e(Item::statusLabel($conversation['item_status'])) ?></span>
                             <span class="chip"><?= e(Reservation::label($conversation['reservation_status'])) ?></span>
                         </div>
                     </div>
-                    <p class="muted"><?= e($conversation['last_message_body']) ?></p>
+                    <div class="conversation-header">
+                        <p class="muted"><?= e($conversation['last_message_body']) ?></p>
+                        <a href="<?= e(base_url('/conversations/' . (int) $conversation['id'])) ?>" class="button-link">Abrir
+                            conversa</a>
+                    </div>
                 </div>
-                <a href="<?= e(base_url('/conversations/' . (int) $conversation['id'])) ?>" class="button-link">Abrir conversa</a>
+
             </article>
         <?php endforeach; ?>
     </section>
